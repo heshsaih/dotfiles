@@ -2,7 +2,7 @@ local wezterm = require("wezterm")
 local config = wezterm.config_builder()
 local mux = wezterm.mux
 
-config.color_scheme = 'Gruvbox dark, hard (base16)'
+config.color_scheme = 'OneDark (base16)'
 config.default_prog = { "/usr/bin/zsh" }
 config.window_background_opacity = 1
 config.text_min_contrast_ratio = 4.5

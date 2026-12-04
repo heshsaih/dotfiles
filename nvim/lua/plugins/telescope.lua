@@ -14,7 +14,7 @@ return {
 					},
 				},
 				defaults = {
-					file_ignore_patterns = { ".git", "node_modules" },
+					file_ignore_patterns = { ".git", "node_modules", "target" },
 				},
 				pickers = {
 					find_files = {

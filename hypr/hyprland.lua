@@ -68,22 +68,25 @@ hl.env("GDK_SCALE", "1")
 -- https://wiki.hypr.land/configuring/core/config-options/#general
 hl.config({
     general = {
-        gaps_in  = 4,
-        gaps_out = 4,
+        gaps_in  = 3,
+        gaps_out = 3,
 
         border_size = 2,
 
         -- https://wiki.hypr.land/configuring/naming-conventions/ for info about colors
         col = {
-            active_border   = "rgba(bed18caa)",
-            inactive_border = "rgba(2d3025aa)",
+            -- Gruvbox colors
+            -- active_border   = "rgba(bed18caa)",
+            -- inactive_border = "rgba(2d3025aa)",
+            active_border = "rgba(e9c796aa)",
+            inactive_border = "rgba(24212caa)",
         },
 
         -- Set to true to enable resizing windows by clicking and dragging on borders and gaps
         resize_on_border = false,
 
         -- Please see https://wiki.hypr.land/configuring/extra/tearing/ before you turn this on
-        allow_tearing = true,
+        allow_tearing = false,
 
         layout = "dwindle",
     },
@@ -92,7 +95,7 @@ hl.config({
 -- https://wiki.hypr.land/configuring/core/config-options/#decoration
 hl.config({
     decoration = {
-        rounding       = 4,
+        rounding       = 0,
         rounding_power = 2,
 
         -- Change transparency of focused and unfocused windows

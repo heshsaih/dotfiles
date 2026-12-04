@@ -63,15 +63,15 @@ return {
 	-- ===================================================
 	-- ## Gruvbox
 	--
-	"ellisonleao/gruvbox.nvim",
-	opts = {
-	    transparent_mode = true,
-	    bold = true,
-	},
-	config = function(_, opts)
-	    require("gruvbox").setup(opts)
-	    vim.cmd.colorscheme("gruvbox")
-	end,
+	-- "ellisonleao/gruvbox.nvim",
+	-- opts = {
+	--     transparent_mode = true,
+	--     bold = true,
+	-- },
+	-- config = function(_, opts)
+	--     require("gruvbox").setup(opts)
+	--     vim.cmd.colorscheme("gruvbox")
+	-- end,
 	--
 	-- ===================================================
 	-- ## Vague
@@ -90,7 +90,7 @@ return {
 	-- end,
 	--
 	-- ===================================================
-	-- ## Vague
+	-- ## Nordic
 	--
 	-- "AlexvZyl/nordic.nvim",
 	-- lazy = false,
@@ -136,16 +136,16 @@ return {
 	-- end,
 	-- ===================================================
 	-- ## Onenord
-	--
-    -- "rmehri01/onenord.nvim",
-    -- opts = {
-    --     disable = {
-    --         background = true,
-    --         float_background = true
-    --     }
-    -- },
-    -- config = function (_, opts)
-    --     require("onenord").setup(opts)
-    --     vim.cmd.colorscheme("onenord")
-    -- end
+
+    "rmehri01/onenord.nvim",
+    opts = {
+        disable = {
+            background = true,
+            float_background = true
+        }
+    },
+    config = function (_, opts)
+        require("onenord").setup(opts)
+        vim.cmd.colorscheme("onenord")
+    end
 }
