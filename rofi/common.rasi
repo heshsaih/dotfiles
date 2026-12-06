@@ -1,10 +1,10 @@
 * {
   font:   "System Default 13";
 
-  bg0     : #1c1c1c;
-  bg1     : #1c1c1c;
-  bg2     : #1c1c1c;
-  bg3     : #1c1c1c;
+  bg0     : #1A2026;
+  bg1     : #1A2026;
+  bg2     : #1A2026;
+  bg3     : #1A2026;
   fg0     : #7a8478;
   fg1     : #859289;
   fg2     : #d3c6aa;
@@ -15,11 +15,11 @@
   magenta : #d699b6;
   cyan    : #83c092;
 
-  accent: #D5A55F;
+  accent: #D9A78B;
   urgent: @red;
 
   background-color : transparent;
-  text-color       : @fg2;
+  text-color       : #D9D1BA;
 
   margin  : 0;
   padding : 0;
