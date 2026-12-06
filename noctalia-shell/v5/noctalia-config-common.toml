@@ -879,7 +879,8 @@ title_scroll = "none"
 type = "active_window"
 
 [widget.battery]
-scale = 0.9
+glyph_position = "after"
+scale = 1.0
 
 [widget.bluetooth]
 show_label = false
