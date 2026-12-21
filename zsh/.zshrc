@@ -107,6 +107,10 @@ alias vim='nvim'
 export QT_QPA_PLATFORMTHEME=qt6ct 
 export PATH=$PATH:/home/kmaciocha/.npm/bin
 export QT_STYLE_OVERRIDE=kvantum
+export JAVA_HOME=/usr/lib/jvm/java-25-openjdk
+alias uni-vpn='sudo openconnect --protocol=anyconnect https://tunel.it.p.lodz.pl --user=s242461 -b'
+alias uni-vm='ssh -L 7007:127.0.0.1:7007 s242461@10.20.40.46'
+export TERMINAL=wezterm
 
 find-project() {
   local dir
@@ -127,3 +131,6 @@ find-project() {
 }
 zle -N find-project
 bindkey '^[^F' find-project
+
+# Unity CLI
+case ":${PATH}:" in *:"$HOME/.local/bin":*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac
